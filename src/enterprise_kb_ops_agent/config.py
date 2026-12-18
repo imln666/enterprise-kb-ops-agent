@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     embed_api_key: SecretStr = Field(min_length=1)
     embed_base_url: str = "https://api.openai.com/v1"
-    embed_mode: str = "text-embedding-3-small"
+    embed_model: str = "text-embedding-3-small"
     embed_batch_size: int = Field(default=64, ge=1, le=256)
     embed_timeout_connect: float = Field(default=10.0, gt=0)
     embed_timeout_read: float = Field(default=60.0, gt=0)
